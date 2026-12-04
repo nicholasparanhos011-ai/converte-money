@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#071e16">
+    <link rel="stylesheet" href="styles.css">
+    <title>Nick Money</title>
+</head>
+<body>
+    <main class="converter">
+        <div class="brand">
+            <div class="brand-mark" aria-hidden="true">$</div>
+            <span>Nick Money</span>
+        </div>
+
+        <section class="converter-card" aria-labelledby="converter-title">
+            <div class="card-header">
+                <p class="eyebrow">Conversor de moeda</p>
+                <h1 id="converter-title">Real para Dolar</h1>
+            </div>
+
+            <div class="fields">
+                <label for="valor-real">
+                    <span>Valor em reais</span>
+                    <div class="input-wrap">
+                        <b>R$</b>
+                        <input id="valor-real" type="number" placeholder="0,00" step="0.01" min="0" inputmode="decimal">
+                    </div>
+                </label>
+
+                <div class="exchange-icon" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" role="img">
+                        <path d="M7 7h11m0 0-3-3m3 3-3 3M17 17H6m0 0 3 3m-3-3 3-3"/>
+                    </svg>
+                </div>
+
+                <label for="valor-dolar">
+                    <span>Valor em dolar</span>
+                    <div class="input-wrap">
+                        <b>US$</b>
+                        <input id="valor-dolar" type="number" placeholder="0,00" step="0.01" readonly>
+                    </div>
+                </label>
+            </div>
+
+            <button id="converter" type="button">
+                Converter agora
+                <span aria-hidden="true">→</span>
+            </button>
+
+            <p class="rate">Cotacao atual: <strong>1 dólar = R$ 5,97</strong></p>
+        </section>
+    </main>
+    <script src="script.js"></script>
+</body>
+</html>
